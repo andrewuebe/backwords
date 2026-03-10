@@ -1,0 +1,43 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+.output
+.nitro
+.tanstack
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# SpacetimeDB local config
+spacetime.local.json
+
+# Generated bindings (regenerate with npm run spacetime:generate)
+src/module_bindings
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# BMAD methodology
+_bmad
+_bmad-output
+
+# AI assistant configs
+.claude
+.cursor
+AGENTS.md
+CLAUDE.md
